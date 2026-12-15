@@ -227,17 +227,3 @@ git commit -m "Describe your changes"
 # Push changes
 git push origin main
 ```
-
----
-
-## Future Scope
-
-Potential directions for further development include:
-
-- Expanded business management capabilities.
-- Improved reporting and data visualization.
-- Workflow automation for repetitive operations.
-- Additional integrations with relevant business services.
-- Enhanced application performance and scalability.
-
----
